@@ -1,10 +1,10 @@
 # Ucapin — Privacy Policy
 
-- **App:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-- **Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-- **Contact:** talero.dev@gmail.com
-- **Effective date:** December 2, 2026
-- **Version:** 1.1, for app version 1.0.0 (versionCode 10000) and later
+**App:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
+**Developer:** Talero
+**Contact:** talero.dev@gmail.com
+**Effective date:** November 10, 2026
+**Version:** 1.0, for app version 1.0.0 (versionCode 10000)
 
 > This is the English text; the Indonesian text is published alongside it at https://github.com/talero-dev/ucapin-privacy-policy.
 > Indonesian is the app's primary language; where the two texts differ, the Indonesian one
@@ -34,11 +34,8 @@ described in section 6.
 
 ## 2. Who we are
 
-Ucapin is published by **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps**
-("Talero Apps", "we"), who is the data controller for the processing described here. Talero Apps
-is registered in the Registry of Entrepreneurs of Georgia (National Agency of Public Registry)
-under identification number 306553501 and is based in Tbilisi, Georgia; the postal address is
-available on request at talero.dev@gmail.com. Write to **talero.dev@gmail.com** for any question about this policy, to ask what is
+Ucapin is published by **Talero**, who is the data controller for the processing
+described here. Write to **talero.dev@gmail.com** for any question about this policy, to ask what is
 held about you, or to ask for something to be deleted.
 
 ## 3. What stays on your device
@@ -344,10 +341,6 @@ are honoured under the **GDPR** (EU/EEA and the UK), the **LGPD** (Brazil) and t
 (Türkiye): access, rectification, erasure, restriction, objection, portability, and withdrawal of
 consent at any time without affecting what was lawful before.
 
-Talero Apps is established in Georgia, outside the EU, the EEA and the UK. It has not designated a
-representative under Article 27 of the GDPR or of the UK GDPR; you can contact Talero Apps directly
-at talero.dev@gmail.com.
-
 In practice, most of these you can exercise yourself: "Hapus data saya" is erasure, and "Opsi
 privasi iklan" is withdrawal of consent. For anything else, write to talero.dev@gmail.com. We answer
 within 30 days.
@@ -359,7 +352,6 @@ reported AI output.
 
 **International transfers.** Google processes the data described here on infrastructure that may
 be outside your country, including the United States, under the terms linked in section 6.
-Messages you send us by e-mail are handled by the operator, Talero Apps, in Georgia.
 
 ## 12. Security
 
@@ -387,30 +379,20 @@ Material changes will be announced in the app before they take effect. The effec
 top of this page always says which version is current, and the previous versions are in the
 project's version control history.
 
-**Version history**
-
-- **1.1 — December 2, 2026:** operator identity updated to the Georgian individual entrepreneur
-  (Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps); no change to the data
-  collected.
-- **1.0 — November 10, 2026:** first version.
-
 ## 15. Contact
 
-- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
-  identification number 306553501
-- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
-- **Privacy contact:** talero.dev@gmail.com
+**Data controller:** Talero
+**Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Kebijakan Privasi (Bahasa Indonesia) — Ucapin
 
-- **Aplikasi:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-- **Pengembang:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
-- **Kontak:** talero.dev@gmail.com
-- **Berlaku sejak:** 2 Desember 2026
-- **Versi:** 1.1, untuk aplikasi versi 1.0.0 (versionCode 10000) dan sesudahnya
+**Aplikasi:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
+**Pengembang:** Talero
+**Kontak:** talero.dev@gmail.com
+**Berlaku sejak:** 10 November 2026
+**Versi:** 1.0, untuk aplikasi versi 1.0.0 (versionCode 10000)
 
 > Ini teks bahasa Indonesia dan inilah yang berlaku bagi pengguna di Indonesia. Teks bahasa
 > Inggris diterbitkan bersamanya di https://github.com/talero-dev/ucapin-privacy-policy.
@@ -439,13 +421,8 @@ yang dijelaskan di bagian 6.
 
 ## 2. Siapa kami
 
-Ucapin diterbitkan oleh **Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero
-Apps** ("Talero Apps", "kami"), yang bertindak sebagai pengendali data untuk pemrosesan yang
-dijelaskan di sini. Talero Apps adalah pengusaha perorangan yang terdaftar di Daftar
-Pengusaha Georgia (Badan Nasional Pendaftaran Publik / National Agency of Public Registry) dengan
-nomor identifikasi 306553501
-dan berkedudukan di Tbilisi, Georgia; alamat pos tersedia atas permintaan melalui
-talero.dev@gmail.com. Silakan tulis ke **talero.dev@gmail.com** untuk pertanyaan apa pun
+Ucapin diterbitkan oleh **Talero**, yang bertindak sebagai pengendali data untuk
+pemrosesan yang dijelaskan di sini. Silakan tulis ke **talero.dev@gmail.com** untuk pertanyaan apa pun
 tentang kebijakan ini, untuk menanyakan data apa yang disimpan tentang Anda, atau untuk meminta
 penghapusan.
 
@@ -762,10 +739,6 @@ permintaan yang sama kami layani berdasarkan **GDPR** (Uni Eropa/EEA dan Inggris
 portabilitas, dan penarikan persetujuan kapan saja tanpa memengaruhi keabsahan pemrosesan
 sebelumnya.
 
-Talero Apps berkedudukan di Georgia, di luar Uni Eropa, EEA, dan Inggris. Talero Apps tidak
-menunjuk perwakilan berdasarkan Pasal 27 GDPR maupun UK GDPR; Anda dapat menghubungi Talero Apps
-langsung di talero.dev@gmail.com.
-
 Sebagian besar hak itu bisa Anda jalankan sendiri: "Hapus data saya" adalah penghapusan, dan
 "Opsi privasi iklan" adalah penarikan persetujuan. Untuk hal lain, tulis ke talero.dev@gmail.com. Kami
 menjawab dalam 30 hari.
@@ -777,8 +750,7 @@ dan peninjauan hasil AI yang dilaporkan.
 
 **Transfer ke luar negeri.** Google memproses data yang dijelaskan di sini pada infrastruktur yang
 dapat berada di luar negara Anda, termasuk Amerika Serikat, dengan ketentuan yang ditautkan di
-bagian 6. Pesan yang Anda kirim kepada kami melalui email ditangani oleh operator, Talero Apps,
-di Georgia.
+bagian 6.
 
 ## 12. Keamanan
 
@@ -808,17 +780,7 @@ Perubahan yang berarti akan diumumkan di dalam aplikasi sebelum berlaku. Tanggal
 atas halaman ini selalu menunjukkan versi yang sedang berlaku, dan versi-versi sebelumnya tersimpan
 di riwayat version control proyek.
 
-**Riwayat versi**
-
-- **1.1 — 2 Desember 2026:** identitas operator diperbarui menjadi pengusaha perorangan Georgia
-  (Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps); tidak ada perubahan
-  pada data yang dikumpulkan.
-- **1.0 — 10 November 2026:** versi pertama.
-
 ## 15. Kontak
 
-- **Pengendali data:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
-- **Pendaftaran:** Daftar Pengusaha Georgia (Badan Nasional Pendaftaran Publik / National Agency
-  of Public Registry), nomor identifikasi 306553501
-- **Lokasi:** Tbilisi, Georgia (alamat pos tersedia atas permintaan melalui talero.dev@gmail.com)
-- **Kontak privasi:** talero.dev@gmail.com
+**Pengendali data:** Talero
+**Kontak privasi:** talero.dev@gmail.com
