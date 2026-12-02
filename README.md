@@ -1,10 +1,10 @@
 # Ucapin — Privacy Policy
 
-**App:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-**Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Contact:** talero.dev@gmail.com
-**Effective date:** 2 December 2026
-**Version:** 1.1, for app version 1.0.0 (versionCode 10000) and later
+- **App:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
+- **Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Contact:** talero.dev@gmail.com
+- **Effective date:** December 2, 2026
+- **Version:** 1.1, for app version 1.0.0 (versionCode 10000) and later
 
 > This is the English text; the Indonesian text is published alongside it at https://github.com/talero-dev/ucapin-privacy-policy.
 > Indonesian is the app's primary language; where the two texts differ, the Indonesian one
@@ -389,28 +389,28 @@ project's version control history.
 
 **Version history**
 
-- **1.1 — 2 December 2026:** operator identity updated to the Georgian individual entrepreneur
+- **1.1 — December 2, 2026:** operator identity updated to the Georgian individual entrepreneur
   (Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps); no change to the data
   collected.
-- **1.0 — 10 November 2026:** first version.
+- **1.0 — November 10, 2026:** first version.
 
 ## 15. Contact
 
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
-identification number 306553501
-**Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
+  identification number 306553501
+- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Kebijakan Privasi (Bahasa Indonesia) — Ucapin
 
-**Aplikasi:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-**Pengembang:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
-**Kontak:** talero.dev@gmail.com
-**Berlaku sejak:** 2 Desember 2026
-**Versi:** 1.1, untuk aplikasi versi 1.0.0 (versionCode 10000) dan sesudahnya
+- **Aplikasi:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
+- **Pengembang:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
+- **Kontak:** talero.dev@gmail.com
+- **Berlaku sejak:** 2 Desember 2026
+- **Versi:** 1.1, untuk aplikasi versi 1.0.0 (versionCode 10000) dan sesudahnya
 
 > Ini teks bahasa Indonesia dan inilah yang berlaku bagi pengguna di Indonesia. Teks bahasa
 > Inggris diterbitkan bersamanya di https://github.com/talero-dev/ucapin-privacy-policy.
@@ -441,8 +441,9 @@ yang dijelaskan di bagian 6.
 
 Ucapin diterbitkan oleh **Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero
 Apps** ("Talero Apps", "kami"), yang bertindak sebagai pengendali data untuk pemrosesan yang
-dijelaskan di sini. Talero Apps adalah pengusaha perorangan yang terdaftar di Registry of
-Entrepreneurs of Georgia (National Agency of Public Registry) dengan nomor identifikasi 306553501
+dijelaskan di sini. Talero Apps adalah pengusaha perorangan yang terdaftar di Daftar
+Pengusaha Georgia (Badan Nasional Pendaftaran Publik / National Agency of Public Registry) dengan
+nomor identifikasi 306553501
 dan berkedudukan di Tbilisi, Georgia; alamat pos tersedia atas permintaan melalui
 talero.dev@gmail.com. Silakan tulis ke **talero.dev@gmail.com** untuk pertanyaan apa pun
 tentang kebijakan ini, untuk menanyakan data apa yang disimpan tentang Anda, atau untuk meminta
@@ -816,8 +817,8 @@ di riwayat version control proyek.
 
 ## 15. Kontak
 
-**Pengendali data:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
-**Pendaftaran:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), nomor
-identifikasi 306553501
-**Lokasi:** Tbilisi, Georgia (alamat pos tersedia atas permintaan melalui talero.dev@gmail.com)
-**Kontak privasi:** talero.dev@gmail.com
+- **Pengendali data:** Individual Entrepreneur LEU KRASOUSKI, dengan nama dagang Talero Apps
+- **Pendaftaran:** Daftar Pengusaha Georgia (Badan Nasional Pendaftaran Publik / National Agency
+  of Public Registry), nomor identifikasi 306553501
+- **Lokasi:** Tbilisi, Georgia (alamat pos tersedia atas permintaan melalui talero.dev@gmail.com)
+- **Kontak privasi:** talero.dev@gmail.com
