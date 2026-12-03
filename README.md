@@ -1,7 +1,7 @@
 # Ucapin — Privacy Policy
 
 - **App:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-- **Developer:** Leu Krasouski, trading as Talero Apps
+- **Developer:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
 - **Contact:** talero.dev@gmail.com
 - **Effective date:** December 3, 2026
 - **Version:** 1.1, for app version 1.0.0 (versionCode 10000) and later
@@ -34,9 +34,10 @@ described in section 6.
 
 ## 2. Who we are
 
-Ucapin is published by **Leu Krasouski, trading as Talero Apps** ("Talero Apps", "we"), who is
-the data controller for the processing described here. Talero Apps is based in Warsaw, Poland
-(postal address available on request at talero.dev@gmail.com). Write to **talero.dev@gmail.com**
+Ucapin is published by **Leu Krasouski, trading as Talero Apps** (sole trader registered in Poland,
+NIP 9522253012, REGON 527911009; "Talero Apps", "we"), who is the data controller for the
+processing described here. Talero Apps is based at ul. Mieczysława Pożaryskiego 65, 04-632
+Warszawa, Poland. Write to **talero.dev@gmail.com**
 for any question about this policy, to ask what is held about you, or to ask for something to be
 deleted.
 
@@ -391,14 +392,15 @@ project's version control history.
 
 **Version history**
 
-- **1.1 — December 3, 2026:** operator identity stated: Leu Krasouski (Talero Apps), Warsaw,
-  Poland; no change to data processing.
+- **1.1 — December 3, 2026:** operator identity stated: Leu Krasouski (Talero Apps; sole trader,
+  NIP 9522253012, REGON 527911009), ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland; no
+  change to data processing.
 - **1.0 — November 10, 2026:** first version.
 
 ## 15. Contact
 
-- **Data controller:** Leu Krasouski, trading as Talero Apps
-- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+- **Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 - **Privacy contact:** talero.dev@gmail.com
 
 ---
@@ -406,7 +408,7 @@ project's version control history.
 # Kebijakan Privasi (Bahasa Indonesia) — Ucapin
 
 - **Aplikasi:** Ucapin: Kartu Ucapan & Status (`com.talero.ucapin`)
-- **Pengembang:** Leu Krasouski, dengan nama dagang Talero Apps
+- **Pengembang:** Leu Krasouski, dengan nama dagang Talero Apps (pengusaha perorangan terdaftar di Polandia, NIP 9522253012, REGON 527911009)
 - **Kontak:** talero.dev@gmail.com
 - **Berlaku sejak:** 3 Desember 2026
 - **Versi:** 1.1, untuk aplikasi versi 1.0.0 (versionCode 10000) dan sesudahnya
@@ -438,10 +440,10 @@ yang dijelaskan di bagian 6.
 
 ## 2. Siapa kami
 
-Ucapin diterbitkan oleh **Leu Krasouski, dengan nama dagang Talero Apps** ("Talero Apps",
-"kami"), yang bertindak sebagai pengendali data untuk pemrosesan yang dijelaskan di sini. Talero
-Apps berkedudukan di Warsawa, Polandia (alamat surat tersedia atas permintaan melalui
-talero.dev@gmail.com). Silakan tulis ke **talero.dev@gmail.com** untuk pertanyaan apa pun
+Ucapin diterbitkan oleh **Leu Krasouski, dengan nama dagang Talero Apps** (pengusaha
+perorangan terdaftar di Polandia, NIP 9522253012, REGON 527911009; "Talero Apps", "kami"), yang
+bertindak sebagai pengendali data untuk pemrosesan yang dijelaskan di sini. Talero Apps beralamat
+di ul. Mieczysława Pożaryskiego 65, 04-632 Warsawa, Polandia. Silakan tulis ke **talero.dev@gmail.com** untuk pertanyaan apa pun
 tentang kebijakan ini, untuk menanyakan data apa yang disimpan tentang Anda, atau untuk meminta
 penghapusan.
 
@@ -809,12 +811,13 @@ di riwayat version control proyek.
 
 **Riwayat versi**
 
-- **1.1 — 3 Desember 2026:** identitas operator dinyatakan: Leu Krasouski (Talero Apps), Warsawa,
+- **1.1 — 3 Desember 2026:** identitas operator dinyatakan: Leu Krasouski (Talero Apps; pengusaha
+  perorangan, NIP 9522253012, REGON 527911009), ul. Mieczysława Pożaryskiego 65, 04-632 Warsawa,
   Polandia; tidak ada perubahan pada pemrosesan data.
 - **1.0 — 10 November 2026:** versi pertama.
 
 ## 15. Kontak
 
-- **Pengendali data:** Leu Krasouski, dengan nama dagang Talero Apps
-- **Lokasi:** Warsawa, Polandia (alamat surat tersedia atas permintaan melalui talero.dev@gmail.com)
+- **Pengendali data:** Leu Krasouski, dengan nama dagang Talero Apps (pengusaha perorangan terdaftar di Polandia, NIP 9522253012, REGON 527911009)
+- **Alamat:** ul. Mieczysława Pożaryskiego 65, 04-632 Warsawa, Polandia
 - **Kontak privasi:** talero.dev@gmail.com
